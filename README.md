@@ -15,16 +15,17 @@ Unlike conventional CNN-based classification approaches, the proposed model inco
 
 
 ## Overview
+
 The proposed method combines:
 
-ImageNet-pretrained ResNet50 backbone
-Spatial feature extraction
-Feature projection into graph nodes
-Dynamic adjacency matrix generation
-Query-key similarity-based graph construction
-Graph message passing
-Feature aggregation and classification
-Multi-class chest X-ray classification
+- ImageNet-pretrained ResNet50 backbone
+- Spatial feature extraction
+- Feature projection into graph nodes
+- Dynamic adjacency matrix generation
+- Query-key similarity-based graph construction
+- Graph message passing
+- Feature aggregation and classification
+- Multi-class chest X-ray classification
 
 ---
 
