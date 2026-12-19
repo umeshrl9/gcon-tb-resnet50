@@ -15,12 +15,7 @@ Unlike conventional CNN-based classification approaches, the proposed model inco
 
 
 ## Overview
-
-
-
 The proposed method combines:
-
-
 
 ImageNet-pretrained ResNet50 backbone
 Spatial feature extraction
@@ -31,13 +26,11 @@ Graph message passing
 Feature aggregation and classification
 Multi-class chest X-ray classification
 
-
 ---
 
 
 
 ## Pipeline Overview
-
 
 
 Chest X-ray Image → Image Preprocessing → ResNet50 Feature Extraction
@@ -105,88 +98,46 @@ The proposed model achieves 99.21% test accuracy, making it a promising approach
 
 
 | Parameter | Value |
-
 |---|---|
-
 | Backbone | ResNet50 (ImageNet pretrained) |
-
 | Input Image Size | 224 × 224 |
-
 | Graph Nodes | 49 |
-
 | Node Feature Dimension | 256 |
-
 | Graph Message-Passing Layers | 2 |
-
 | Optimizer | Adam |
-
 | Initial Learning Rate | 0.0001 |
-
 | Batch Size | 16 |
-
 | Loss Function | Weighted Cross-Entropy |
-
 | Learning Rate Scheduler | ReduceLROnPlateau |
-
 | Maximum Epochs | 100 |
-
 | Dropout | 0.3 |
-
-
 
 ---
 
-
-
 ## How to Run
-
-
 
 ### On Kaggle
 
-
-
-Create a new notebook and add the dataset **TBX11K** ([usmanshams/tbx-11](https://www.kaggle.com/datasets/usmanshams/tbx-11)) via *Add Input*.
-In the notebook settings, set **Accelerator = GPU** and **Internet = ON**. Internet is needed once to download the ImageNet-pretrained ResNet50 weights.
-Clone the repository and move into it:
-
+1. Create a new notebook and add the dataset **TBX11K** ([usmanshams/tbx-11](https://www.kaggle.com/datasets/usmanshams/tbx-11)) via *Add Input*.
+2. In the notebook settings, set **Accelerator = GPU** and **Internet = ON**. Internet is needed once to download the ImageNet-pretrained ResNet50 weights.
+3. Clone the repository and move into it:
 
 ```python
-
 !git clone <repository-url>
-
 %cd <repository-folder>
-
 ```
 
-
-
-4. Train and evaluate the model:
-
-
+4. Train and evaluate the model (100 epochs, as in the paper):
 
 ```python
-
 !python train.py --epochs 100 --out-dir /kaggle/working
-
 ```
-
-
-
-
 
 ### Running locally
 
-
-
 Install the dependencies, download TBX11K, and point `--base-dir` to its `imgs` folder:
 
-
-
 ```bash
-
 pip install torch torchvision numpy scikit-learn pillow
-
 python train.py --epochs 100 --base-dir /path/to/TBX11K/imgs --out-dir ./output
-
 ```
