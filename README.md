@@ -1,4 +1,4 @@
-# GCoN TB Classification (TBX11K) - ResNet50 backbone
+# A Graph Co-Reasoning Network with ResNet50 Backbone for Accurate Tuberculosis Detection from Chest X-rays
 
 GCoN-style (graph co-reasoning) classifier for chest X-ray TB detection on TBX11K,
 3 classes: `health` / `sick` / `tb`.
