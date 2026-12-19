@@ -71,22 +71,35 @@ The proposed model achieves 99.21% test accuracy, making it a promising approach
 
 ## How to Run
 
-Clone the repository:
+### On Kaggle
 
-```bash
-git clone <repository-url>
-cd <repository-folder>
+1. Create a new notebook and add the dataset **TBX11K** ([usmanshams/tbx-11](https://www.kaggle.com/datasets/usmanshams/tbx-11)) via *Add Input*.
+2. In the notebook settings, set **Accelerator = GPU** and **Internet = ON**. Internet is needed once to download the ImageNet-pretrained ResNet50 weights.
+3. Clone the repository and move into it:
+
+```python
+!git clone <repository-url>
+%cd <repository-folder>
 ```
 
-Install the required dependencies:
+4. Train and evaluate the model:
 
-```bash
-pip install torch torchvision numpy scikit-learn matplotlib
+```python
+!python train.py --epochs 100 --out-dir /kaggle/working
 ```
 
-Run the training or evaluation script according to the repository structure:
+The default dataset path is `/kaggle/input/datasets/usmanshams/tbx-11/TBX11K/imgs`. If your notebook mounts the dataset elsewhere, check it with `!ls /kaggle/input` and pass the correct folder (the one containing `health`, `sick` and `tb`):
 
-```bash
-python train.py
+```python
+!python train.py --epochs 100 --out-dir /kaggle/working --base-dir <path-to>/TBX11K/imgs
 ```
 
+
+### Running locally
+
+Install the dependencies, download TBX11K, and point `--base-dir` to its `imgs` folder:
+
+```bash
+pip install torch torchvision numpy scikit-learn pillow
+python train.py --epochs 100 --base-dir /path/to/TBX11K/imgs --out-dir ./output
+```
