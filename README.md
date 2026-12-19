@@ -88,12 +88,6 @@ The proposed model achieves 99.21% test accuracy, making it a promising approach
 !python train.py --epochs 100 --out-dir /kaggle/working
 ```
 
-The default dataset path is `/kaggle/input/datasets/usmanshams/tbx-11/TBX11K/imgs`. If your notebook mounts the dataset elsewhere, check it with `!ls /kaggle/input` and pass the correct folder (the one containing `health`, `sick` and `tb`):
-
-```python
-!python train.py --epochs 100 --out-dir /kaggle/working --base-dir <path-to>/TBX11K/imgs
-```
-
 
 ### Running locally
 
