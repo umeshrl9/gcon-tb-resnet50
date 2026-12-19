@@ -47,7 +47,7 @@ Chest X-ray Image → Image Preprocessing → ResNet50 Feature Extraction
 
 ![Sample Chest X-rays from TBX11K](images/dataset_samples.png)
 
-*Figure 2: Representative chest X-ray samples from the TBX11K dataset across the three target classes: (a) Healthy, (b) Sick (Non-TB), and (c) TB.*
+*Figure 1: Representative chest X-ray samples from the TBX11K dataset across the three target classes: (a) Healthy, (b) Sick (Non-TB), and (c) TB.*
 
 ---
 
@@ -61,7 +61,7 @@ The following figure describes the architecture of the proposed GCoN-ResNet50 me
 
 ![GCoN-ResNet50 Model Architecture](images/architecture.png)
 
-*Figure 1: End-to-end architecture of the proposed ResNet50 + Graph Co-Reasoning Network for tuberculosis classification.*
+*Figure 2: End-to-end architecture of the proposed ResNet50 + Graph Co-Reasoning Network for tuberculosis classification.*
 
 
 ---
