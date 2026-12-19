@@ -59,7 +59,7 @@ Chest X-ray Image → Image Preprocessing → ResNet50 Feature Extraction
 
 The following figure describes the architecture of the proposed GCoN-ResNet50 methodology.
 
-![GCoN-ResNet50 Model Architecture](images/architecture.png)
+![GCoN-ResNet50 Model Architecture](images/Architecture.png)
 
 *Figure 2: End-to-end architecture of the proposed ResNet50 + Graph Co-Reasoning Network for tuberculosis classification.*
 
@@ -128,7 +128,7 @@ The proposed model achieves 99.21% test accuracy, making it a promising approach
 %cd <repository-folder>
 ```
 
-4. Train and evaluate the model (100 epochs, as in the paper):
+4. Train and evaluate the model:
 
 ```python
 !python train.py --epochs 100 --out-dir /kaggle/working
